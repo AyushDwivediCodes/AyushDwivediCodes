@@ -4,8 +4,8 @@ Computer Science undergraduate at **SRM University – AP** (2023–2027, **9.72
 
 - 🎓 **Education:** B.Tech in CSE (Minor in Psychology) @ SRM University AP
 - 📜 **Certifications:**
-  - Oracle Certified Professional: **Java SE 17 Developer** (2026)
-  - MongoDB Certified **Associate Developer** (2026)
+  - Oracle Certified Professional: **Java SE 17 Developer** (2026) — [Verify](https://catalog-education.oracle.com/pls/certview/sharebadge?id=8E4E53652B93EF9EE9C243A8E39A3193F2BEE4CE51E42052F4F5EE115975A26B)
+  - MongoDB Certified **Associate Developer** (2026) — [Verify](https://www.credly.com/go/Hch65c6z)
 - 💻 **Core Stack:** `C++17` · `Java 17` · `MongoDB` · `MySQL` · `Git`
 - 🎯 **Currently Focusing On:** DSA in C++17 & Backend Systems with Java / Spring Boot
 - 📫 **Reach Me:** [LinkedIn](https://www.linkedin.com/in/ayushdcodes/) · `dwivedi_ayush@srmap.edu.in`
