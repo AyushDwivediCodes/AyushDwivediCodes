@@ -1,0 +1,17 @@
+# Hi, I'm Ayush Dwivedi 👋
+
+Computer Science undergraduate at **SRM University – AP** (2023–2027, **9.72 CGPA**) focused on **Backend Engineering** and **Data Structures & Algorithms**.
+
+- 🎓 **Education:** B.Tech in CSE (Minor in Psychology) @ SRM University AP
+- 📜 **Certifications:**
+  - Oracle Certified Professional: **Java SE 17 Developer** (2026)
+  - MongoDB Certified **Associate Developer** (2026)
+- 💻 **Core Stack:** `C++17` · `Java 17` · `MongoDB` · `MySQL` · `Git`
+- 🎯 **Currently Focusing On:** DSA in C++17 & Backend Systems with Java / Spring Boot
+- 📫 **Reach Me:** [LinkedIn](https://www.linkedin.com/in/ayushdcodes/) · `dwivedi_ayush@srmap.edu.in`
+
+---
+
+### Featured Repositories
+- [**sudoku-solver-cpp**](https://github.com/AyushDwivediCodes/sudoku-solver-cpp) — C++17 bitmask-accelerated backtracking Sudoku solver with constraint validation and unit tests.
+- [**dsa-cpp**](https://github.com/AyushDwivediCodes/dsa-cpp) — Topic-wise C++17 DSA solutions and complexity notes.
