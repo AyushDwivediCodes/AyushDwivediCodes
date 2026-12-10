@@ -14,4 +14,5 @@ Computer Science undergraduate at **SRM University – AP** (2023–2027, **9.72
 
 ### Featured Repositories
 - [**sudoku-solver-cpp**](https://github.com/AyushDwivediCodes/sudoku-solver-cpp) — C++17 bitmask-accelerated backtracking Sudoku solver with constraint validation and unit tests.
+- [**car-parking-system-cpp**](https://github.com/AyushDwivediCodes/car-parking-system-cpp) — Role-based 3D multi-level car parking management system in C++17 with O(1) plate lookup, expense tracking, and ASCII visualization.
 - [**dsa-cpp**](https://github.com/AyushDwivediCodes/dsa-cpp) — Topic-wise C++17 DSA solutions and complexity notes.
