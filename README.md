@@ -1,6 +1,6 @@
 # Hi, I'm Ayush Dwivedi 👋
 
-Computer Science undergraduate at **SRM University – AP** (2023–2027, **9.72 CGPA**) focused on **Full-Stack & Backend Engineering**, **AI-Assisted Developer Tooling**, and **Data Structures & Algorithms**.
+Computer Science undergraduate at **SRM University – AP** (2023–2027, **9.72 CGPA**) with a Psychology minor. I build interactive products and use human factors to guide product decisions.
 
 - 🎓 **Education:** B.Tech in CSE (Minor in Psychology) @ SRM University AP
 - 📜 **Certifications:**
@@ -13,6 +13,7 @@ Computer Science undergraduate at **SRM University – AP** (2023–2027, **9.72
 ---
 
 ### Featured Repositories
+- [**TV AI Shop Prototype**](https://github.com/AyushDwivediCodes/tv-ai-shop-prototype) — Connected TV shopping concept with a D-pad navigable demo, product requirements and session analytics. [Live demo](https://ayushdwivedicodes.github.io/tv-ai-shop-prototype/)
 - [**specforge**](https://github.com/AyushDwivediCodes/specforge) — Turn raw client requirements into a delivery-ready engineering plan (user stories, data model, REST API, milestones, risks) with TypeScript, React, Hono, Zod, Gemini API, and Cloudflare Workers.
 - [**hostel-management-system**](https://github.com/AyushDwivediCodes/hostel-management-system) — Role-based hostel management web app (Warden / Supervisor / Security) with visitor check-in/out and student-movement tracking in PHP & MySQL.
 - [**car-parking-system-cpp**](https://github.com/AyushDwivediCodes/car-parking-system-cpp) — Role-based 3D multi-level car parking management system in C++17 with O(1) plate lookup, expense tracking, ASCII visualization, unit tests, and CI.
